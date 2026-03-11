@@ -1,0 +1,65 @@
+<%- layout("/layout/boilerplate") %>
+
+<div class="row">
+  <div class="col-md-8 offset-md-2">
+<br/><br/>
+    <h3 class="mb-4">Create New Listing</h3>
+
+    <form method="POST" action="/listings" novalidate class ="needs-validation" enctype="multipart/form-data">
+
+      <div class="mb-3">
+        <label class="form-label">Title</label>
+        <input name="listing[title]" type="text" class="form-control"
+               placeholder="e.g. Cozy Beachfront Cottage" required>
+      
+<div class="valid-feedback"> Title looks good!</div>
+</div>
+      <div class="mb-3">
+        <label class="form-label">Description</label>
+        <textarea name="listing[description]" class="form-control"
+                  placeholder="Describe your place" required></textarea>
+                  <div class="invalid-feedback"> please short description</div>
+      
+      </div>
+
+      <div class="mb-3">
+          <label for="image" class="form-label">upload image</label>
+          <input
+            name="image"
+            type="file"
+            placeholder="Enter the img url"
+            class="form-control"
+            
+          />
+        </div>
+      
+      
+ <div class="row">
+      <div class="mb-3 col-md-4">
+        <label class="form-label">Price</label>
+        <input name="listing[price]" class="form-control"
+               placeholder="2500" required>
+               <div class="invalid-feedback"> please enter valid price</div>
+      </div>
+
+      <div class="mb-3 col-md-8">
+        <label class="form-label">Country</label>
+        <input name="listing[country]" class="form-control"
+               placeholder="India" required>
+               <div class="invalid-feedback"> please enter the country name </div>
+      
+  </div>
+</div>
+      <div class="mb-3">
+        <label class="form-label">Location</label>
+        <input name="listing[location]" class="form-control"
+               placeholder="Manali, Himachal Pradesh" required>
+               <div class="invalid-feedback"> please enter location!</div>
+      
+      </div>
+
+      <button class="btn btn-dark add-btn">Add Listing</button>
+    </form>
+
+  </div>   <!-- col close -->
+</div>     <!-- row close -->

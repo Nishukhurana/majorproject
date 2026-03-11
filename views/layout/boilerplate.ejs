@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wanderlust</title>
+
+  <!-- Local Bootstrap CSS -->
+  <link rel="stylesheet" href="/css/bootstrap.min.css">
+
+  <!-- Your custom CSS -->
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/rating.css">
+
+  <!-- Font Awesome CDN (optional, can download locally too) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+</head>
+
+<body>
+  <!-- Navbar -->
+  <%- include("../includes/navbar.ejs") %> 
+
+  <!-- Main container -->
+  <div class="container">
+    <%- include("../includes/flash.ejs") %>
+    <div class="container">
+      <%- body %>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <%- include("../includes/footer.ejs") %> 
+
+  <!-- Local Bootstrap JS -->
+  <script src="/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Your custom JS -->
+  <script src="/js/script.js"></script>
+   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</body>
+</html>
