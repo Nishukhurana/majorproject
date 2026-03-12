@@ -3,7 +3,7 @@ require('dotenv').config();
 }
 
 //console.log(process.env.SECRET);
-
+const MongoStore = require("connect-mongo").default;
 const express = require("express");
 const app = express();
 const mongoose = require("mongoose");
